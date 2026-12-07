@@ -1,5 +1,11 @@
 # 🌱 CarbonWise
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB-undefined?style=for-the-badge" alt="Language-Python-3776AB">
+  <img src="https://img.shields.io/badge/AI-Gemini%20%2B%20Dify-4285F4-undefined?style=for-the-badge" alt="AI-Gemini %2B Dify-4285F4">
+  <img src="https://img.shields.io/badge/Theme-Sustainability-2A9D8F-undefined?style=for-the-badge" alt="Theme-Sustainability-2A9D8F">
+</p>
+
 > **Track. Understand. Reduce.**
 >
 > An AI-powered sustainability assistant that helps individuals calculate, understand, and reduce their carbon footprint through personalized insights and actionable recommendations.
